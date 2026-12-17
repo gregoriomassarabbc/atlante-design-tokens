@@ -1,0 +1,12 @@
+{
+  "name": "atlante-design-tokens",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "validate": "node scripts/validate-tokens.mjs"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1"
+  }
+}

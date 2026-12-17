@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": {
+    "fileKey": "O61wxesxW9PyN7Yu84gHqm",
+    "pageNodeId": "2317:2",
+    "pageName": "00 Design System",
+    "reviewedOn": "2026-12-17"
+  },
+  "primitives": {
+    "colors": {
+      "light/bg": {
+        "type": "color",
+        "value": "#F5F6F8",
+        "source": {
+          "sourceNodeId": "2317:2",
+          "collection": "Graphite Primitives",
+          "variableId": "VariableID:2322:5"
+        }
+      },
+      "dark/bg": {
+        "type": "color",
+        "value": "#13171D",
+        "source": {
+          "sourceNodeId": "2317:2",
+          "collection": "Graphite Primitives",
+          "variableId": "VariableID:2322:6"
+        }
+      }
+    },
+    "spacing": {
+      "md": {
+        "type": "dimension",
+        "value": 12,
+        "unit": "px",
+        "source": {
+          "sourceNodeId": "2317:2",
+          "collection": "Spacing",
+          "variableId": "VariableID:2322:68"
+        }
+      }
+    },
+    "radius": {
+      "md": {
+        "type": "dimension",
+        "value": 10,
+        "unit": "px",
+        "source": {
+          "sourceNodeId": "2317:2",
+          "collection": "Radius",
+          "variableId": "VariableID:2322:74"
+        }
+      }
+    },
+    "typography": {
+      "family": {
+        "sans": {
+          "type": "fontFamily",
+          "value": "Inter",
+          "source": {
+            "sourceNodeId": "2317:2",
+            "collection": "Typography Primitives",
+            "variableId": "VariableID:2322:77"
+          }
+        }
+      },
+      "weight": {
+        "regular": {
+          "type": "fontWeight",
+          "value": 400,
+          "source": {
+            "sourceNodeId": "2317:2",
+            "collection": "Typography Primitives",
+            "variableId": "VariableID:2322:78"
+          }
+        }
+      },
+      "size": {
+        "body": {
+          "type": "dimension",
+          "value": 14,
+          "unit": "px",
+          "source": {
+            "sourceNodeId": "2317:2",
+            "collection": "Typography Primitives",
+            "variableId": "VariableID:2322:84"
+          }
+        }
+      },
+      "lineHeight": {
+        "body": {
+          "type": "dimension",
+          "value": 21,
+          "unit": "px",
+          "source": {
+            "sourceNodeId": "2317:2",
+            "styleId": "S:a0bc3c82e90181a892af428fa60a8d310fedb64d,",
+            "styleName": "Graphite/Body/Default"
+          }
+        }
+      },
+      "letterSpacing": {
+        "body": {
+          "type": "dimension",
+          "value": 0,
+          "unit": "px",
+          "source": {
+            "sourceNodeId": "2317:2",
+            "styleId": "S:a0bc3c82e90181a892af428fa60a8d310fedb64d,",
+            "styleName": "Graphite/Body/Default"
+          }
+        }
+      }
+    }
+  },
+  "semantic": {
+    "colors": {
+      "color/bg/canvas": {
+        "type": "color",
+        "light": {
+          "ref": "primitives.colors.light/bg"
+        },
+        "dark": {
+          "ref": "primitives.colors.dark/bg"
+        }
+      }
+    },
+    "typography": {
+      "body/default": {
+        "type": "typography",
+        "fontFamily": {
+          "ref": "primitives.typography.family.sans"
+        },
+        "fontSize": {
+          "ref": "primitives.typography.size.body"
+        },
+        "fontWeight": {
+          "ref": "primitives.typography.weight.regular"
+        },
+        "lineHeight": {
+          "ref": "primitives.typography.lineHeight.body"
+        },
+        "letterSpacing": {
+          "ref": "primitives.typography.letterSpacing.body"
+        }
+      }
+    }
+  }
+}
